@@ -25,3 +25,13 @@ Abre la dirección que indique Vite (por defecto, `http://localhost:3000`).
 - `src/components/BuscadorPeliculas.vue`: interfaz y resultados.
 - `src/services/communicationManager.js`: consultas a OMDb.
 - `src/styles/main.scss`: estilos de la aplicación.
+
+## Capturas
+
+### Pantalla inicial
+
+![Pantalla inicial del buscador](capturas/pantalla-inicial.png)
+
+### Resultados de búsqueda
+
+![Resultados de búsqueda de películas](capturas/resultados.png)
