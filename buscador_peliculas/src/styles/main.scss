@@ -1,0 +1,52 @@
+.v-application {
+    background-color: #4a0003 !important;
+    font-family: "Poppins", sans-serif !important;
+}
+
+
+
+h1, h2, h3,
+.v-app-bar-title {
+  font-family: "Cinzel", serif !important;
+  letter-spacing: 1px;
+}
+
+
+// Todo el texto de la app
+body,
+.v-application,
+h1, h2, h3, h4, p, span, strong {
+  color: hsl(51, 56%, 59%);
+}
+
+// Campo de búsqueda
+.v-label,
+.v-field__input {
+  color: hsl(51, 56%, 59%) !important;
+  opacity: 1;
+}
+
+// Título del app-bar
+.v-app-bar-title {
+  color: hsl(51, 56%, 59%) !important;
+}
+
+.boton-info {
+  color: hsl(51, 56%, 59%) !important;
+  border-color: hsl(51, 56%, 59%) !important;
+}
+
+
+.tarjeta-pelicula-i-barra {
+  background-color: #151515 !important;
+  transition: transform 0.3s ease, box-shadow 0.3s ease !important;
+
+  &:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 0 20px rgba(255, 221, 0, 0.6) !important;
+  }
+}
+
+.cercar-btn {
+  background-color: #151515 !important;
+}
